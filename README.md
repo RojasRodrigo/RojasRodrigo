@@ -166,13 +166,13 @@ Proyecto web con servidor Node.js, Express y persistencia SQLite. Forma parte de
 
 </div>
 
-## Objetivos
+<!-- ## Objetivos
 
 - Construir aplicaciones completas, mantenibles y seguras.
 - Profundizar en backend, bases de datos y arquitectura de software.
 - Mejorar mis prácticas de testing, documentación y despliegue.
 - Seguir aprendiendo Linux y ciberseguridad.
-- Participar en proyectos colaborativos y aportar a la comunidad.
+- Participar en proyectos colaborativos y aportar a la comunidad.-->
 
 ## Contacto
 
