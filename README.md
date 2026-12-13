@@ -2,7 +2,7 @@
 
 <img src="banner-rodrigo.svg" width="100%" alt="Rodrigo Rojas Soliz — Software Developer">
 
-### Software Developer · Full Stack Development · Backend · Cybersecurity
+### Desarrollador de software · Desarrollo Full Stack · Backend · Ciberseguridad
 
 Desarrollo de software, integración de APIs y aprendizaje continuo en tecnologías web y seguridad informática.
 
@@ -10,13 +10,14 @@ Desarrollo de software, integración de APIs y aprendizaje continuo en tecnolog�
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rodrigo-rojas-soliz-377653265/)
 [![Location](https://img.shields.io/badge/Cochabamba-Bolivia-00A6B8?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Cochabamba%2C%20Bolivia)
 
-[About](#-about-me) · [Workflow](#-how-i-work) · [Projects](#-featured-projects) · [Stack](#-tech-stack) · [Learning](#-currently-learning) · [Activity](#-github-activity)
+[Sobre mí](#sobre-mi) · [Forma de trabajo](#como-trabajo) · [Proyectos](#proyectos-destacados) · [Tecnologías](#tecnologias) · [Aprendizaje](#aprendizaje-actual) · [Actividad](#actividad-en-github)
 
 </div>
 
 ---
 
-## About Me
+<a id="sobre-mi"></a>
+## Sobre mí
 
 ¡Hola! Soy **Rodrigo Rojas Soliz**, desarrollador de software en formación y autodidacta de Cochabamba, Bolivia. Me interesa diseñar y construir aplicaciones que resuelvan problemas reales, desde interfaces web hasta servicios backend, integración de APIs y persistencia de datos.
 
@@ -35,26 +36,28 @@ focus:
 mindset: Learn by building, testing and improving
 ```
 
-## How I Work
+<a id="como-trabajo"></a>
+## Cómo trabajo
 
 Me gusta trabajar de forma iterativa: comprender el problema, diseñar una solución, desarrollarla, probarla y mejorarla a partir de los resultados.
 
 ```mermaid
 flowchart LR
-    A(["💡 Problem"]) --> B["📐 Plan & Design"]
-    B --> C["💻 Build"]
-    C --> D["🧪 Test"]
-    D --> E(["🚀 Improve & Deploy"])
-    D -. "Feedback" .-> B
+    A(["💡 Problema"]) --> B["📐 Planificación y diseño"]
+    B --> C["Construcción"]
+    C --> D["Pruebas"]
+    D --> E(["Mejora y despliegue"])
+    D -. "Retroalimentación" .-> B
 ```
 
-## Featured Projects
+<a id="proyectos-destacados"></a>
+## Proyectos destacados
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🚑 SIGEM
+### SIGEM
 **Sistema de Gestión de Emergencias Médicas**
 
 Proyecto académico para estudiar la optimización del despacho de ambulancias mediante grafos viales dinámicos y comunicación en tiempo real, tomando como caso de estudio el área metropolitana de Cochabamba.
@@ -65,13 +68,13 @@ Proyecto académico para estudiar la optimización del despacho de ambulancias m
 <td width="50%" valign="top">
 
 ### Marley Motors
-**Website para taller automotriz**
+**Sitio web para taller automotriz**
 
 Aplicación web para presentar servicios y recibir solicitudes de clientes, con formulario de contacto y confirmación por correo.
 
 `Next.js` `React` `Supabase` `Tailwind CSS`
 
-[🌐 Live Demo](https://marley-motors.vercel.app/)
+[🌐 Demo en vivo](https://marley-motors.vercel.app/)
 
 </td>
 </tr>
@@ -85,7 +88,7 @@ Proyecto con autenticación, administración de usuarios e integración de un as
 
 `HTML` `CSS` `JavaScript` `Playwright`
 
-[🌐 Live Demo](https://plataforma-educativa-rho.vercel.app/)
+[🌐 Demo en vivo](https://plataforma-educativa-rho.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
@@ -97,14 +100,14 @@ Proyecto de comercio electrónico desarrollado con React y Vite, aplicando compo
 
 `React` `Vite` `JavaScript` `Tailwind CSS`
 
-[📦 Repository](https://github.com/RojasRodrigo/e-commerce)
+[Repositorio](https://github.com/RojasRodrigo/e-commerce)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🔗 Dolibarr API Integration
+### Integración API con Dolibarr
 **Integración de un ERP mediante API REST**
 
 Pruebas e integración de Dolibarr Cloud con una aplicación React + Vite, utilizando un backend para gestionar las credenciales y las solicitudes a la API.
@@ -114,7 +117,7 @@ Pruebas e integración de Dolibarr Cloud con una aplicación React + Vite, utili
 </td>
 <td width="50%" valign="top">
 
-### JavaScript Learning Projects
+### Proyectos de aprendizaje de JavaScript
 **Prácticas y proyectos de aprendizaje**
 
 Repositorios donde he trabajado ejercicios, entregas y proyectos de JavaScript como parte de mi formación.
@@ -129,15 +132,16 @@ Repositorios donde he trabajado ejercicios, entregas y proyectos de JavaScript c
 
 > Los proyectos académicos y personales pueden encontrarse en distintas etapas de desarrollo. Las tecnologías indicadas corresponden a herramientas utilizadas durante su construcción; no representan certificaciones ni dominio experto.
 
-## Tech Stack
+<a id="tecnologias"></a>
+## Tecnologías
 
 <table>
 <tr>
-<th align="left">Area</th>
-<th align="left">Technologies</th>
+<th align="left">Área</th>
+<th align="left">Tecnologías</th>
 </tr>
 <tr>
-<td><b>Languages</b></td>
+<td><b>Lenguajes</b></td>
 <td><img src="https://skillicons.dev/icons?i=js,ts,php,python,java,cpp" alt="JavaScript, TypeScript, PHP, Python, Java, C++"></td>
 </tr>
 <tr>
@@ -149,16 +153,17 @@ Repositorios donde he trabajado ejercicios, entregas y proyectos de JavaScript c
 <td><img src="https://skillicons.dev/icons?i=nodejs,nestjs,laravel" alt="Node.js, NestJS, Laravel"></td>
 </tr>
 <tr>
-<td><b>Databases</b></td>
+<td><b>Bases de datos</b></td>
 <td><img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,sqlite" alt="PostgreSQL, MySQL, Supabase, SQLite"></td>
 </tr>
 <tr>
-<td><b>Tools & Systems</b></td>
+<td><b>Herramientas y sistemas</b></td>
 <td><img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" alt="Git, GitHub, Docker, Linux, VS Code, Postman"></td>
 </tr>
 </table>
 
-## Currently Learning
+<a id="aprendizaje-actual"></a>
+## Aprendizaje actual
 
 Estoy desarrollando fundamentos técnicos para avanzar progresivamente en ciberseguridad:
 
@@ -169,7 +174,8 @@ Estoy desarrollando fundamentos técnicos para avanzar progresivamente en cibers
 - Ethical Hacking y Penetration Testing.
 - Prácticas en laboratorios controlados y autorizados.
 
-## GitHub Activity
+<a id="actividad-en-github"></a>
+## Actividad en GitHub
 
 <div align="center">
 
@@ -180,7 +186,7 @@ Estoy desarrollando fundamentos técnicos para avanzar progresivamente en cibers
 
 </div>
 
-## Goals
+## Objetivos
 
 - Seguir desarrollando proyectos Full Stack.
 - Profundizar en backend, APIs REST y arquitectura de software.
@@ -188,7 +194,7 @@ Estoy desarrollando fundamentos técnicos para avanzar progresivamente en cibers
 - Fortalecer mis conocimientos de Linux, redes y ciberseguridad.
 - Colaborar en proyectos y contribuir a la comunidad open source.
 
-## Contact
+## Contacto
 
 <div align="center">
 
@@ -201,7 +207,7 @@ Estoy desarrollando fundamentos técnicos para avanzar progresivamente en cibers
 
 <div align="center">
 
-**Build · Learn · Test · Improve**
+**Construir · Aprender · Probar · Mejorar**
 
 <sub>Gracias por visitar mi perfil.</sub>
 
