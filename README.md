@@ -43,7 +43,7 @@ Me gusta trabajar de forma iterativa: comprender el problema, diseñar una soluc
 
 ```mermaid
 flowchart LR
-    A(["💡 Problema"]) --> B["📐 Planificación y diseño"]
+    A(["Problema"]) --> B["📐 Planificación y diseño"]
     B --> C["Construcción"]
     C --> D["Pruebas"]
     D --> E(["Mejora y despliegue"])
@@ -62,7 +62,7 @@ flowchart LR
 
 Proyecto académico para estudiar la optimización del despacho de ambulancias mediante grafos viales dinámicos y comunicación en tiempo real, tomando como caso de estudio el área metropolitana de Cochabamba.
 
-`Web Development` `Graph Algorithms` `WebSockets`
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs&theme=light" height="35" alt="HTML, CSS, JavaScript y Node.js">
 
 </td>
 <td width="50%" valign="top">
@@ -72,7 +72,7 @@ Proyecto académico para estudiar la optimización del despacho de ambulancias m
 
 Aplicación web para presentar servicios y recibir solicitudes de clientes, con formulario de contacto y confirmación por correo.
 
-`Next.js` `React` `Supabase` `Tailwind CSS`
+<img src="https://skillicons.dev/icons?i=nextjs,react,supabase,tailwind&theme=light" height="35" alt="Next.js, React, Supabase y Tailwind CSS">
 
 [🌐 Demo en vivo](https://marley-motors.vercel.app/)
 
@@ -86,7 +86,7 @@ Aplicación web para presentar servicios y recibir solicitudes de clientes, con 
 
 Proyecto con autenticación, administración de usuarios e integración de un asistente conversacional con IA. Se trabajó también en pruebas de calidad con Playwright.
 
-`HTML` `CSS` `JavaScript` `Playwright`
+<img src="https://skillicons.dev/icons?i=html,css,js,playwright&theme=light" height="35" alt="HTML, CSS, JavaScript y Playwright">
 
 [🌐 Demo en vivo](https://plataforma-educativa-rho.vercel.app/)
 
@@ -98,7 +98,7 @@ Proyecto con autenticación, administración de usuarios e integración de un as
 
 Proyecto de comercio electrónico desarrollado con React y Vite, aplicando componentes reutilizables, navegación y estilos con Tailwind CSS.
 
-`React` `Vite` `JavaScript` `Tailwind CSS`
+<img src="https://skillicons.dev/icons?i=react,vite,js,tailwind&theme=light" height="35" alt="React, Vite, JavaScript y Tailwind CSS">
 
 [Repositorio](https://github.com/RojasRodrigo/e-commerce)
 
@@ -112,7 +112,7 @@ Proyecto de comercio electrónico desarrollado con React y Vite, aplicando compo
 
 Pruebas e integración de Dolibarr Cloud con una aplicación React + Vite, utilizando un backend para gestionar las credenciales y las solicitudes a la API.
 
-`REST API` `React` `Vite` `JavaScript`
+<img src="https://skillicons.dev/icons?i=react,vite,js,nodejs&theme=light" height="35" alt="React, Vite, JavaScript y Node.js">
 
 </td>
 <td width="50%" valign="top">
@@ -124,7 +124,7 @@ Repositorios donde he trabajado ejercicios, entregas y proyectos de JavaScript c
 
 [JavaScrip_CoderHouse](https://github.com/RojasRodrigo/JavaScrip_CoderHouse) · [PreEntrega-2](https://github.com/RojasRodrigo/PreEntrega-2) · [PreEntrega3js-rojas](https://github.com/RojasRodrigo/PreEntrega3js-rojas) · [Proyecto-final-JS](https://github.com/RojasRodrigo/Proyecto-final-JS)
 
-`JavaScript` `SCSS` `HTML`
+<img src="https://skillicons.dev/icons?i=js,scss,html&theme=light" height="35" alt="JavaScript, SCSS y HTML">
 
 </td>
 </tr>
