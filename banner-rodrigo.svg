@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Rodrigo Rojas Soliz — Software Developer</title>
+<desc id="desc">Dark technology banner with a cyan teal gradient and subtle network geometry.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#101820"/><stop offset=".56" stop-color="#12384a"/><stop offset="1" stop-color="#00a6b8"/></linearGradient>
+ <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#63e5e8" stop-opacity=".65"/><stop offset="1" stop-color="#63e5e8" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="300" fill="#0d1117"/>
+<path d="M0 0H1200V220L1040 250H0Z" fill="url(#bg)"/>
+<path d="M0 253L300 226L610 252L920 222L1200 246" fill="none" stroke="url(#fade)" stroke-width="2"/>
+<g fill="none" stroke="#8be9eb" stroke-opacity=".24" stroke-width="2">
+ <path d="M890 45h65v65h-65zM955 78h65v65h-65zM1020 45h65v65h-65zM922 110v52h66M1052 110v52h-66"/>
+ <circle cx="922" cy="78" r="5" fill="#8be9eb"/><circle cx="1052" cy="78" r="5" fill="#8be9eb"/><circle cx="987" cy="143" r="5" fill="#8be9eb"/>
+</g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+ <text x="600" y="124" fill="#fff" font-size="58" font-weight="750" letter-spacing="-1.5">Rodrigo Rojas Soliz</text>
+ <text x="600" y="174" fill="#e0fbfb" font-size="23" font-weight="550">Software Developer · Full Stack · Backend</text>
+ <text x="600" y="211" fill="#a6e9eb" font-size="15" letter-spacing="3">BUILDING · LEARNING · SECURING</text>
+</g>
+</svg>
