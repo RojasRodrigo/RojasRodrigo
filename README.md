@@ -39,7 +39,7 @@ interests:
 <tr>
 <td width="50%" valign="top">
 
-### 🚍 Terminal Terrestre
+### Terminal Terrestre
 **Sistema de gestión y optimización de operaciones**
 
 Aplicación web que modela rutas como un grafo y administra despachos mediante estructuras de datos. Incluye cálculo de rutas con Dijkstra, cola de prioridad y actualizaciones en tiempo real.
@@ -51,33 +51,33 @@ Aplicación web que modela rutas como un grafo y administra despachos mediante e
 </td>
 <td width="50%" valign="top">
 
-### 🏢 Sinergia Group
+### Sinergia Group
 **Plataforma para gestión de trámites aduaneros**
 
 Aplicación con sitio público, panel de clientes y panel administrativo para una agencia despachante de aduanas. La solución utiliza Supabase como backend, autenticación, políticas Row Level Security y Edge Functions para operaciones administrativas.
 
 **Tecnologías:** React, Vite, Supabase, PostgreSQL y Edge Functions.
 
-<sub>🔒 Proyecto privado</sub>
+<sub>Proyecto privado</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 Sistema de Triaje y Atención Hospitalaria
+### Sistema de Triaje y Atención Hospitalaria
 **Aplicación de escritorio en Java**
 
 Sistema académico con interfaz gráfica Swing para registrar y gestionar pacientes, clasificar prioridades y apoyar el flujo de atención. Implementa estructuras propias: árbol binario de decisión para triaje, cola enlazada con prioridad y FIFO en empates, y pila LIFO para historial y deshacer acciones.
 
 **Tecnologías:** Java 8+, Maven, Swing y FlatLaf.
 
-<sub>🔒 Proyecto privado · Simulación académica; no sustituye protocolos médicos.</sub>
+<sub>Proyecto privado · Simulación académica; no sustituye protocolos médicos.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 🛒 E-Commerce + Dolibarr
+### E-Commerce + Dolibarr
 **Tienda web integrada con un ERP**
 
 Aplicación de comercio electrónico con catálogo, búsqueda, filtros, carrito y flujo de pedidos. Integra Dolibarr mediante API REST para consultar productos, existencias, pedidos y facturas. El backend mantiene las credenciales fuera del frontend y gestiona sesiones y operaciones con el ERP.
@@ -91,7 +91,7 @@ Aplicación de comercio electrónico con catálogo, búsqueda, filtros, carrito 
 <tr>
 <td width="50%" valign="top">
 
-### 🚗 Marley Motors
+### Marley Motors
 **Sitio web para un taller automotriz**
 
 Aplicación web para presentar servicios y recibir solicitudes de clientes, con formulario de contacto y flujo de confirmación por correo. Cuenta con una versión publicada.
@@ -100,12 +100,12 @@ Aplicación web para presentar servicios y recibir solicitudes de clientes, con 
 
 [Ver demo](https://marley-motors.vercel.app/)
 
-<sub>🔒 Código fuente privado</sub>
+<sub>Código fuente privado</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 Plataforma Educativa
+### Plataforma Educativa
 **Aplicación web con gestión de usuarios**
 
 Proyecto web con servidor Node.js, Express y persistencia SQLite. Forma parte de mis prácticas de desarrollo de aplicaciones y gestión de usuarios.
