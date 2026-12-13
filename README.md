@@ -16,7 +16,7 @@ Desarrollo de software, integración de APIs y aprendizaje continuo en tecnolog�
 
 ---
 
-## 🧠 About Me
+## About Me
 
 ¡Hola! Soy **Rodrigo Rojas Soliz**, desarrollador de software en formación y autodidacta de Cochabamba, Bolivia. Me interesa diseñar y construir aplicaciones que resuelvan problemas reales, desde interfaces web hasta servicios backend, integración de APIs y persistencia de datos.
 
@@ -35,7 +35,7 @@ focus:
 mindset: Learn by building, testing and improving
 ```
 
-## 🧭 How I Work
+## How I Work
 
 Me gusta trabajar de forma iterativa: comprender el problema, diseñar una solución, desarrollarla, probarla y mejorarla a partir de los resultados.
 
@@ -48,7 +48,7 @@ flowchart LR
     D -. "Feedback" .-> B
 ```
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
@@ -64,7 +64,7 @@ Proyecto académico para estudiar la optimización del despacho de ambulancias m
 </td>
 <td width="50%" valign="top">
 
-### 🚗 Marley Motors
+### Marley Motors
 **Website para taller automotriz**
 
 Aplicación web para presentar servicios y recibir solicitudes de clientes, con formulario de contacto y confirmación por correo.
@@ -114,7 +114,7 @@ Pruebas e integración de Dolibarr Cloud con una aplicación React + Vite, utili
 </td>
 <td width="50%" valign="top">
 
-### 📚 JavaScript Learning Projects
+### JavaScript Learning Projects
 **Prácticas y proyectos de aprendizaje**
 
 Repositorios donde he trabajado ejercicios, entregas y proyectos de JavaScript como parte de mi formación.
@@ -129,7 +129,7 @@ Repositorios donde he trabajado ejercicios, entregas y proyectos de JavaScript c
 
 > Los proyectos académicos y personales pueden encontrarse en distintas etapas de desarrollo. Las tecnologías indicadas corresponden a herramientas utilizadas durante su construcción; no representan certificaciones ni dominio experto.
 
-## 🧰 Tech Stack
+## Tech Stack
 
 <table>
 <tr>
@@ -158,7 +158,7 @@ Repositorios donde he trabajado ejercicios, entregas y proyectos de JavaScript c
 </tr>
 </table>
 
-## 🔐 Currently Learning
+## Currently Learning
 
 Estoy desarrollando fundamentos técnicos para avanzar progresivamente en ciberseguridad:
 
@@ -169,7 +169,7 @@ Estoy desarrollando fundamentos técnicos para avanzar progresivamente en cibers
 - Ethical Hacking y Penetration Testing.
 - Prácticas en laboratorios controlados y autorizados.
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
@@ -180,7 +180,7 @@ Estoy desarrollando fundamentos técnicos para avanzar progresivamente en cibers
 
 </div>
 
-## 🎯 Goals
+## Goals
 
 - Seguir desarrollando proyectos Full Stack.
 - Profundizar en backend, APIs REST y arquitectura de software.
@@ -188,7 +188,7 @@ Estoy desarrollando fundamentos técnicos para avanzar progresivamente en cibers
 - Fortalecer mis conocimientos de Linux, redes y ciberseguridad.
 - Colaborar en proyectos y contribuir a la comunidad open source.
 
-## 📫 Contact
+## Contact
 
 <div align="center">
 
