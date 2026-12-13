@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner-rodrigo.svg" width="100%" alt="Rodrigo Rojas Soliz — Software Developer">
+<!-- <img src="banner-rodrigo.svg" width="100%" alt="Rodrigo Rojas Soliz — Software Developer">-->
 
 ### Software Developer · Full Stack · Backend · Software Engineering
 
