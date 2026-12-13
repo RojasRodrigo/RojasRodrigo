@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Rodrigo Rojas Soliz — Desarrollador de software</title>
-<desc id="desc">Banner tecnológico oscuro con degradado cian y geometría de red sutil.</desc>
+<title id="title">Rodrigo Rojas Soliz — Software Developer</title>
+<desc id="desc">Dark technology banner with a cyan teal gradient and subtle network geometry.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#101820"/><stop offset=".56" stop-color="#12384a"/><stop offset="1" stop-color="#00a6b8"/></linearGradient>
  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#63e5e8" stop-opacity=".65"/><stop offset="1" stop-color="#63e5e8" stop-opacity="0"/></linearGradient>
@@ -14,7 +14,7 @@
 </g>
 <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
  <text x="600" y="124" fill="#fff" font-size="58" font-weight="750" letter-spacing="-1.5">Rodrigo Rojas Soliz</text>
- <text x="600" y="174" fill="#e0fbfb" font-size="23" font-weight="550">Desarrollador de software · Full Stack · Backend</text>
- <text x="600" y="211" fill="#a6e9eb" font-size="15" letter-spacing="3">CONSTRUYENDO · APRENDIENDO · ASEGURANDO</text>
+ <text x="600" y="174" fill="#e0fbfb" font-size="23" font-weight="550">Software Developer · Full Stack · Backend</text>
+ <text x="600" y="211" fill="#a6e9eb" font-size="15" letter-spacing="3">BUILDING · LEARNING · SECURING</text>
 </g>
 </svg>

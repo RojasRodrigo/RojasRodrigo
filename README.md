@@ -81,7 +81,7 @@ Aplicación web para presentar servicios y recibir solicitudes de clientes, con 
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 Plataforma Educativa
+### Plataforma Educativa
 **Aplicación web educativa**
 
 Proyecto con autenticación, administración de usuarios e integración de un asistente conversacional con IA. Se trabajó también en pruebas de calidad con Playwright.
@@ -93,7 +93,7 @@ Proyecto con autenticación, administración de usuarios e integración de un as
 </td>
 <td width="50%" valign="top">
 
-### 🛒 E-Commerce
+### E-Commerce
 **Tienda online con React**
 
 Proyecto de comercio electrónico desarrollado con React y Vite, aplicando componentes reutilizables, navegación y estilos con Tailwind CSS.
